@@ -1,3 +1,5 @@
+## Czy model językowy może wygenerować trafną prognozę, ile będzie kosztować w Polsce paliwo za tydzień albo za miesiąc? Sprawdzam.
+
 Z powodu wojny w Iranie wraca temat cen paliw. Od 28 lutego de facto zablokowana jest Cieśnina Ormuz a przez nią przepływa ok. 20% światowego handlu ropą. Ubezpieczyciele wycofali pokrycie ryzyka wojennego dla tankowców. Ceny hurtowe w Polsce już poszły w górę.
 
 Nota na marginesie: gdyby ten konflikt zaczął się jesienią, byłoby gorzej - sezon grzewczy, wyższy popyt na diesla i gaz. To zapewne nie jest przypadek.
