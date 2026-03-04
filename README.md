@@ -1,5 +1,7 @@
 # Forecasting with LLM Deep Research
 
+![Ilustracja: Nano Banana](Statue-of-Liberty-tanking-AIgen.png)
+
 Eksperyment: czy systemy AI typu Deep Research (Gemini, Manus) przewidzą ceny paliw w Polsce w kontekście wojny USA/Izrael-Iran (luty-marzec 2026)?
 
 Nie jest to test naukowy. To demonstracja metody -- jeden temat, dwa modele, dwa różne prompty, porównanie wyników.
