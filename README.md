@@ -4,7 +4,7 @@ Eksperyment: czy systemy AI typu Deep Research (Gemini, Manus) przewidzą ceny p
 
 Nie jest to test naukowy. To demonstracja metody -- jeden temat, dwa modele, dwa różne prompty, porównanie wyników.
 
-Autor: [Martin Sawicki](https://www.linkedin.com/in/martinsawicki/)
+Autor: [Martin Sawicki](https://www.linkedin.com/in/msawicki/)
 
 ## Struktura repozytorium
 
